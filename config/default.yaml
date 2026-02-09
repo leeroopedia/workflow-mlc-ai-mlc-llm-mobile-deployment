@@ -1,0 +1,45 @@
+# MLC-LLM Mobile Deployment - Default Configuration
+#
+# This file provides default values for the deployment pipeline.
+# Override specific values via CLI flags or environment variables.
+
+# Target platform: "iphone" or "android"
+device: "android"
+
+# MLC-LLM source directory (override via --mlc-llm-source-dir or MLC_LLM_SOURCE_DIR)
+# mlc_llm_source_dir: "/path/to/mlc-llm"
+
+# Output directory for packaged artifacts
+output_dir: "dist"
+
+# JIT compilation settings
+jit:
+  # Optimization level: O0, O1, O2
+  optimization: "O2"
+  # Cache policy: ON, OFF, READONLY, REDO
+  policy: "ON"
+
+# iOS-specific settings
+ios:
+  # Build target: "device" or "simulator"
+  target: "device"
+  # Architecture: "arm64" or "x86_64"
+  arch: "arm64"
+  # Minimum iOS version
+  deployment_target: "14.0"
+
+# Android-specific settings
+android:
+  # ABI: "arm64-v8a"
+  abi: "arm64-v8a"
+  # Minimum API level
+  api_level: 24
+  # GPU backend: "opencl"
+  gpu_backend: "opencl"
+
+# Model defaults (applied to all models unless overridden per-model)
+model_defaults:
+  # Reduce context window for mobile memory constraints
+  context_window_size: 2048
+  # Smaller prefill chunks for mobile
+  prefill_chunk_size: 128

@@ -1,0 +1,35 @@
+{
+  "device": "android",
+  "model_list": [
+    {
+      "model": "HF://mlc-ai/Qwen3-0.6B-q0f16-MLC",
+      "model_id": "Qwen3-0.6B-q0f16-MLC",
+      "estimated_vram_bytes": 1500000000,
+      "bundle_weight": false,
+      "overrides": {
+        "prefill_chunk_size": 128,
+        "context_window_size": 2048
+      }
+    },
+    {
+      "model": "HF://mlc-ai/Gemma-2-2b-it-q4f16_1-MLC",
+      "model_id": "Gemma-2-2b-it-q4f16_1-MLC",
+      "estimated_vram_bytes": 3000000000,
+      "bundle_weight": false,
+      "overrides": {
+        "prefill_chunk_size": 128,
+        "context_window_size": 2048
+      }
+    },
+    {
+      "model": "HF://mlc-ai/Llama-3.2-3B-Instruct-q4f16_0-MLC",
+      "model_id": "Llama-3.2-3B-Instruct-q4f16_0-MLC",
+      "estimated_vram_bytes": 3000000000,
+      "bundle_weight": false,
+      "overrides": {
+        "prefill_chunk_size": 128,
+        "context_window_size": 2048
+      }
+    }
+  ]
+}

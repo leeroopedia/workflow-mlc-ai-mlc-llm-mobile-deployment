@@ -1,0 +1,12 @@
+# Core MLC-LLM dependency
+# mlc-llm must be installed from source or via pip
+# See: https://llm.mlc.ai/docs/install/mlc_llm.html
+
+# Workflow dependencies
+pyyaml>=6.0
+jsonschema>=4.17
+requests>=2.28
+tqdm>=4.65
+
+# Optional: for running validation tests
+# pytest>=7.0

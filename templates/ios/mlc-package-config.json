@@ -1,0 +1,15 @@
+{
+  "device": "iphone",
+  "model_list": [
+    {
+      "model": "HF://mlc-ai/MODEL_NAME_HERE",
+      "model_id": "MODEL_ID_HERE",
+      "estimated_vram_bytes": 3000000000,
+      "bundle_weight": true,
+      "overrides": {
+        "prefill_chunk_size": 128,
+        "context_window_size": 2048
+      }
+    }
+  ]
+}
